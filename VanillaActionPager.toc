@@ -1,0 +1,13 @@
+## Interface: 120001
+## Title: VanillaActionPager
+## Notes: Page default action bars with modifier keys - hold to swap, release to return
+## Author: BigBear
+## Version: 0.1.0
+## SavedVariables: VanillaActionPagerDB
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+
+Data.lua
+Debug.lua
+Core.lua
+PageManager.lua
+UI\SettingsPanel.lua
